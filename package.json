@@ -15,7 +15,7 @@
     "discord-api-types": "0.38.62",
     "eslint": "10.16.0",
     "eslint-config-promise": "github:promise/eslint-config",
-    "typescript": "5.9.3",
+    "typescript": "7.0.2",
     "wrangler": "4.169.1"
   },
   "packageManager": "pnpm@12.26.0"
