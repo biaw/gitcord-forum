@@ -24,7 +24,6 @@ jobs:
       uses: pnpm/setup@a0881977cd8ea73b1ed212236c99ca10dcc80cf4 # v3.1.1
       with:
         require-lockfile: true
-        cache: true
 
     - name: Run ESLint
       run: pnpm lint
@@ -41,7 +40,6 @@ jobs:
       uses: pnpm/setup@a0881977cd8ea73b1ed212236c99ca10dcc80cf4 # v3.1.1
       with:
         require-lockfile: true
-        cache: true
 
     #- name: Generate worker types
     #  run: pnpm run generate-types --check
